@@ -127,6 +127,7 @@ const TEAM = [
       { name: "Jona Ackerschott",   role: "PhD Student", photo: "images/team/Jona.jpg", blurb: "Anomaly Detection for Stellar Streams and Unfolding.", links: {} },
       { name: "Pradyun Hebbar",     role: "PhD Student", photo: "images/team/Pradyun.jpg", blurb: "Foundation Models and Agentic AI.", links: {} },
       { name: "Andreas Hermansen",  role: "PhD Student", photo: "images/team/Andreas.png", blurb: "AIPHY fellow. Co-supervised with Prof. Voloshynovskiy. Foundation Models and Event Reconstruction.", links: {} },
+      { name: "Ethan Meszaros",     role: "PhD Student", photo: "images/team/Ethan.jpg", blurb: "Cotutelle with Prof. Arguin (Université de Montréal). Theory-Agnostic Searches for New Physics and ATLAS ITk Upgrade.", links: {} },
       { name: "Stephen Mulligan",   role: "PhD Student", photo: "images/team/Stephen.jpg", blurb: "Searches for New Physics and Optimal Detector Design.", links: {} },
       { name: "Ivan Oleksiyuk",     role: "PhD Student", photo: "images/team/Ivan.png", blurb: "Co-supervised with Prof. Voloshynovskiy. Searches for New Physics.", links: {} },
       { name: "Giovanni Ottaviano", role: "PhD Student", photo: "images/team/Giovanni.jpg", blurb: "AIPHY fellow. Co-supervised with Prof. Biau (Sorbonne University). Foundation Models and Agentic AI.", links: {} },
