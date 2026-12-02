@@ -1152,7 +1152,7 @@ const PUB_CATEGORIES = [
    large ATLAS Collaboration author lists.
    ------------------------------------------------------------------------ */
 const METRICS = {
-  updated: "November 2026",
+  updated: "December 2026",
   groups: [
     {
       label: "Papers with 10 or fewer authors",
@@ -1160,7 +1160,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=100&page=1&q=find%20a%20tobias%20golling&author_count=10%20authors%20or%20fewer",
       stats: [
         { label: "Papers",    value: 61 },
-        { label: "Citations", value: 1306 },
+        { label: "Citations", value: 1305 },
         { label: "h-index",   value: 19 },
       ],
     },
@@ -1170,7 +1170,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20a%20tobias%20golling",
       stats: [
         { label: "Papers",    value: 1658 },
-        { label: "Citations", value: 252822 },
+        { label: "Citations", value: 252936 },
         { label: "h-index",   value: 222 },
       ],
     },
@@ -1331,7 +1331,7 @@ const PUBLICATIONS = [
     title: "Is Tokenization Needed for Masked Particle Modelling?",
     authors: "M. Leigh, S. Klein, F. Charton, T. Golling, L. Heinrich, M. Kagan, I. Ochoa, M. Osadchy",
     journal: "Mach.Learn.Sci.Tech. 6, 025075 (2025)",
-    citations: 38,
+    citations: 37,
     arxiv: "https://arxiv.org/abs/2409.12589",
     doi: "https://doi.org/10.1088/2632-2153/addb98",
     inspire: "https://inspirehep.net/literature/2830443",
@@ -1531,7 +1531,7 @@ const PUBLICATIONS = [
     title: "Masked particle modeling on sets: towards self-supervised high energy physics foundation models",
     authors: "T. Golling, L. Heinrich, M. Kagan, S. Klein, M. Leigh, M. Osadchy, J. A. Raine",
     journal: "Mach.Learn.Sci.Tech. 5, 035074 (2024)",
-    citations: 110,
+    citations: 109,
     star: true,
     arxiv: "https://arxiv.org/abs/2401.13537",
     doi: "https://doi.org/10.1088/2632-2153/ad64a8",
@@ -1628,7 +1628,7 @@ const PUBLICATIONS = [
     title: "PC-JeDi: Diffusion for particle cloud generation in high energy physics",
     authors: "M. Leigh, D. Sengupta, G. Quétant, J. A. Raine, K. Zoch, T. Golling",
     journal: "SciPost Phys. 16, 018 (2024)",
-    citations: 77,
+    citations: 78,
     star: true,
     arxiv: "https://arxiv.org/abs/2303.05376",
     doi: "https://doi.org/10.21468/SciPostPhys.16.1.018",
