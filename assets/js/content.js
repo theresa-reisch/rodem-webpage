@@ -1189,7 +1189,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20a%20tobias%20golling",
       stats: [
         { label: "Papers",    value: 1661 },
-        { label: "Citations", value: 257752 },
+        { label: "Citations", value: 257832 },
         { label: "h-index",   value: 225 },
       ],
     },
@@ -1961,7 +1961,7 @@ const PUBLICATIONS = [
     title: "ATLAS flavour-tagging algorithms for the LHC Run 2 pp collision dataset",
     authors: "ATLAS Collaboration",
     journal: "Eur.Phys.J.C 83, 681 (2023)",
-    citations: 504,
+    citations: 505,
     star: true,
     arxiv: "https://arxiv.org/abs/2211.16345",
     doi: "https://doi.org/10.1140/epjc/s10052-023-11699-1",
