@@ -245,6 +245,24 @@ const TEAM = [
    ------------------------------------------------------------------------ */
 const NEWS = [
   {
+    date: "December 2026",
+    title: "The Gl\u00fchwein Workshop in Geneva",
+    body: "The Gl\u00fchwein Workshop came to CERN this December: three " +
+          "days on machine learning in high-energy physics, and a hard-hat " +
+          "visit to the experiments in between. Organised by Theresa Reisch, " +
+          "Alexander Froch and Tobias Golling. Thank you to everyone who came " +
+          "\u2014 and on to next December.",
+    link: "https://indico.cern.ch/event/1717867/",
+    photos: [
+      { src: "images/events/gluehwein-2026.jpg",
+        alt: "The workshop participants on the lawn at CERN on a sunny winter day, the CERN pipe on the right and snow on the mountains behind." },
+      { src: "images/Gluehwein-2026/visit-gallery.jpg",
+        alt: "Participants in orange CERN hard hats on a gallery walkway beside a large particle detector." },
+      { src: "images/Gluehwein-2026/visit-magnet.jpg",
+        alt: "Participants grouped in front of a large red magnet in an experimental hall lit in blue." },
+    ],
+  },
+  {
     date: "October 2026",
     title: "Presentations at the 2026 HMBS + Exotics workshop",
     body: "The 2026 ATLAS HMBS + Exotics workshop took place in Clermont-Ferrand " +
@@ -2363,13 +2381,15 @@ const EVENTS = [
 
   /* --- The Glühwein workshop: the small December meeting on machine learning
          in high-energy physics. Heidelberg 2022, Vienna 2023, Karlsruhe 2024,
-         Aachen 2025 — and Geneva next. ------------------------------------- */
+         Aachen 2025, Geneva 2026. ---------------------------------------- */
   {
     year: 2026, title: "Glühwein Workshop — Geneva edition",
     series: "Glühwein Workshop", dates: "14–16 December 2026",
     venue: "Salle Marie Sklodowska-Curie, CERN, Geneva",
-    role: "Initiator and host", upcoming: true,
-    body: "A small meeting on the latest in machine learning and how it is being applied to high-energy physics, held over three December days. Geneva takes it on after Heidelberg 2022, Vienna 2023, Karlsruhe 2024 and Aachen 2025.",
+    role: "Initiator and host",
+    body: "A small meeting on the latest in machine learning and how it is being applied to high-energy physics, held over three December days, with a visit to CERN\u2019s experimental facilities. Geneva took it on after Heidelberg 2022, Vienna 2023, Karlsruhe 2024 and Aachen 2025.",
+    image: "images/events/gluehwein-2026.jpg",
+    imageAlt: "The workshop participants on the lawn at CERN on a sunny winter day, the CERN pipe on the right and snow on the mountains behind.",
     url: "https://indico.cern.ch/event/1717867/",
   },
   {
