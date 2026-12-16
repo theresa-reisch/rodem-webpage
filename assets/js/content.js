@@ -1161,7 +1161,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=100&page=1&q=find%20a%20tobias%20golling&author_count=10%20authors%20or%20fewer",
       stats: [
         { label: "Papers",    value: 61 },
-        { label: "Citations", value: 1326 },
+        { label: "Citations", value: 1327 },
         { label: "h-index",   value: 19 },
       ],
     },
@@ -1171,7 +1171,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20a%20tobias%20golling",
       stats: [
         { label: "Papers",    value: 1661 },
-        { label: "Citations", value: 257620 },
+        { label: "Citations", value: 257752 },
         { label: "h-index",   value: 225 },
       ],
     },
