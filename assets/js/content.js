@@ -1189,7 +1189,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20a%20tobias%20golling",
       stats: [
         { label: "Papers",    value: 1662 },
-        { label: "Citations", value: 257795 },
+        { label: "Citations", value: 257820 },
         { label: "h-index",   value: 225 },
       ],
     },
