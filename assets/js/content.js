@@ -1171,7 +1171,7 @@ const PUB_CATEGORIES = [
    large ATLAS Collaboration author lists.
    ------------------------------------------------------------------------ */
 const METRICS = {
-  updated: "December 2026",
+  updated: "January 2027",
   groups: [
     {
       label: "Papers with 10 or fewer authors",
@@ -1189,7 +1189,7 @@ const METRICS = {
       link: "https://inspirehep.net/literature?sort=mostrecent&size=25&page=1&q=find%20a%20tobias%20golling",
       stats: [
         { label: "Papers",    value: 1664 },
-        { label: "Citations", value: 258482 },
+        { label: "Citations", value: 258542 },
         { label: "h-index",   value: 226 },
       ],
     },
